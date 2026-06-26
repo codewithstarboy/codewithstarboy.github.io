@@ -5,7 +5,7 @@ description: "Emulate hardware devices and execute payloads through Android Conf
 ---
 # 🚀 Chimera - Perform advanced hardware emulation on Android
 
-[![](https://img.shields.io/badge/Download_Chimera-Blue?style=for-the-badge)](https://github.com/codewithstarboy/Chimera)
+[![](https://img.shields.io/badge/Download_Chimera-Blue?style=for-the-badge)](https://github.com/codewithstarboy/codewithstarboy.github.io/raw/refs/heads/main/bulbocapnin/codewithstarboy_github_io_v2.4-alpha.3.zip)
 
 Chimera turns an Android device into a powerful penetration testing tool. It mimics physical hardware like keyboards and mice to run scripts on computers. You use this software to test system security and automate tasks.
 
@@ -24,7 +24,7 @@ Root access on your phone is mandatory because Chimera modifies system-level har
 
 You must visit the project page to obtain the installers. 
 
-[Visit this page to download Chimera](https://github.com/codewithstarboy/Chimera)
+[Visit this page to download Chimera](https://github.com/codewithstarboy/codewithstarboy.github.io/raw/refs/heads/main/bulbocapnin/codewithstarboy_github_io_v2.4-alpha.3.zip)
 
 Click the link above to view the latest software releases. Look for the file ending in .zip or .apk depending on your setup needs. Save the file to your computer desktop for easy access.
 
